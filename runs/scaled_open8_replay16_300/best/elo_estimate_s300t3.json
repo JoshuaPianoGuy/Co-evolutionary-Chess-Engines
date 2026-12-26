@@ -1,0 +1,5604 @@
+{
+  "anchor": {
+    "mix0.00": 1320.0
+  },
+  "ratings": [
+    {
+      "player": "mix1.00",
+      "elo": -297.646875550129,
+      "ci95": [
+        -429.120774481289,
+        -221.80809394542558
+      ],
+      "score": 0.04943820224719101,
+      "games": 890,
+      "identified": true
+    },
+    {
+      "player": "mix0.95",
+      "elo": -319.2855848164431,
+      "ci95": [
+        -449.17146495903154,
+        -251.39646948135507
+      ],
+      "score": 0.05789473684210526,
+      "games": 950,
+      "identified": true
+    },
+    {
+      "player": "mix0.90",
+      "elo": -187.83077896596205,
+      "ci95": [
+        -299.3259917242128,
+        -109.79776893499071
+      ],
+      "score": 0.0913265306122449,
+      "games": 980,
+      "identified": true
+    },
+    {
+      "player": "mix0.80",
+      "elo": -85.56261389880133,
+      "ci95": [
+        -192.41343564439876,
+        -15.919438607653323
+      ],
+      "score": 0.08673469387755102,
+      "games": 980,
+      "identified": true
+    },
+    {
+      "player": "mix0.65",
+      "elo": 122.50305295790447,
+      "ci95": [
+        26.316312309549584,
+        172.8648591216351
+      ],
+      "score": 0.11020408163265306,
+      "games": 980,
+      "identified": true
+    },
+    {
+      "player": "mix0.50",
+      "elo": 323.94411930134316,
+      "ci95": [
+        241.55437068678228,
+        375.35325641366893
+      ],
+      "score": 0.14744897959183673,
+      "games": 980,
+      "identified": true
+    },
+    {
+      "player": "mix0.30",
+      "elo": 588.8332340643517,
+      "ci95": [
+        520.918627075713,
+        629.0910929923361
+      ],
+      "score": 0.29642857142857143,
+      "games": 980,
+      "identified": true
+    },
+    {
+      "player": "mix0.15",
+      "elo": 850.1521238408706,
+      "ci95": [
+        784.2761226705474,
+        892.142685746814
+      ],
+      "score": 0.5547368421052632,
+      "games": 950,
+      "identified": true
+    },
+    {
+      "player": "mix0.00",
+      "elo": 1320.0,
+      "ci95": [
+        1320.0,
+        1320.0
+      ],
+      "score": 0.9275280898876405,
+      "games": 890,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_s300t3",
+      "elo": 681.437522471061,
+      "ci95": [
+        563.1546617538467,
+        782.0598652118524
+      ],
+      "score": 0.75,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_s300t3",
+      "elo": 633.2658238132962,
+      "ci95": [
+        514.5172976730483,
+        737.8080492041906
+      ],
+      "score": 0.7305555555555555,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_s300t3",
+      "elo": 776.2542096441383,
+      "ci95": [
+        659.1570737044656,
+        880.6841297665235
+      ],
+      "score": 0.7861111111111111,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_s300t3",
+      "elo": 599.8630102678275,
+      "ci95": [
+        493.97414284201926,
+        699.132282274862
+      ],
+      "score": 0.7166666666666667,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth",
+      "elo": 626.5217608496313,
+      "ci95": [
+        495.5905439068048,
+        734.2754685158791
+      ],
+      "score": 0.7277777777777777,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned",
+      "elo": 580.1877805920507,
+      "ci95": [
+        457.15301670506824,
+        681.2305235402088
+      ],
+      "score": 0.7083333333333334,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth",
+      "elo": 606.4811814827303,
+      "ci95": [
+        490.4526312955708,
+        691.9337436139314
+      ],
+      "score": 0.7194444444444444,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned",
+      "elo": 667.4944766826377,
+      "ci95": [
+        546.3302306558995,
+        751.915483420669
+      ],
+      "score": 0.7444444444444445,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_3ply",
+      "elo": 626.5217608496313,
+      "ci95": [
+        500.0819874177598,
+        728.2991680658438
+      ],
+      "score": 0.7277777777777777,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_3ply",
+      "elo": 815.0979143390679,
+      "ci95": [
+        704.5582673428509,
+        906.9963623917429
+      ],
+      "score": 0.8,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_3ply",
+      "elo": 831.0957926500871,
+      "ci95": [
+        710.3005814632386,
+        940.4256822719407
+      ],
+      "score": 0.8055555555555556,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_3ply",
+      "elo": 738.8418624912492,
+      "ci95": [
+        623.4780117517198,
+        832.8626184150507
+      ],
+      "score": 0.7722222222222223,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_t3",
+      "elo": 761.1308789067532,
+      "ci95": [
+        633.9820701068659,
+        854.8021550106776
+      ],
+      "score": 0.7805555555555556,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_t3",
+      "elo": 738.8418624912493,
+      "ci95": [
+        615.3079972517532,
+        836.6051249256783
+      ],
+      "score": 0.7722222222222223,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_t3",
+      "elo": 847.3864878382169,
+      "ci95": [
+        737.5797085839221,
+        952.5945354215143
+      ],
+      "score": 0.8111111111111111,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_t3",
+      "elo": 724.2273819670721,
+      "ci95": [
+        592.1237003371846,
+        849.0777308022095
+      ],
+      "score": 0.7666666666666667,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_4ply",
+      "elo": 761.1308789067533,
+      "ci95": [
+        665.316960641298,
+        849.4316418733971
+      ],
+      "score": 0.7805555555555556,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_4ply",
+      "elo": 753.6501339764467,
+      "ci95": [
+        644.5711452623578,
+        866.8374997316768
+      ],
+      "score": 0.7777777777777778,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_4ply",
+      "elo": 776.2542096441383,
+      "ci95": [
+        652.9285586518014,
+        877.6708366311171
+      ],
+      "score": 0.7861111111111111,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_4ply",
+      "elo": 783.900516299938,
+      "ci95": [
+        665.6938801749154,
+        898.4144656750842
+      ],
+      "score": 0.7888888888888889,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_t3_4ply",
+      "elo": 768.6649661671794,
+      "ci95": [
+        635.551700249344,
+        872.5323695033892
+      ],
+      "score": 0.7833333333333333,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_t3_4ply",
+      "elo": 791.605889318242,
+      "ci95": [
+        666.8860450764872,
+        897.2122720476264
+      ],
+      "score": 0.7916666666666666,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_t3_4ply",
+      "elo": 823.0615648658207,
+      "ci95": [
+        697.3260216908401,
+        927.8460379866372
+      ],
+      "score": 0.8027777777777778,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_t3_4ply",
+      "elo": 753.6501339764467,
+      "ci95": [
+        634.9849128334232,
+        852.0109709787912
+      ],
+      "score": 0.7777777777777778,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_t3_k8",
+      "elo": 815.0979143390678,
+      "ci95": [
+        716.9710036178697,
+        890.9198790013712
+      ],
+      "score": 0.8,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_t3_k8",
+      "elo": 724.2273819670721,
+      "ci95": [
+        599.0864448721761,
+        811.5374309180971
+      ],
+      "score": 0.7666666666666667,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_t3_k8",
+      "elo": 823.0615648658207,
+      "ci95": [
+        697.3476763925096,
+        917.5573621676417
+      ],
+      "score": 0.8027777777777778,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_t3_k8",
+      "elo": 709.795201774636,
+      "ci95": [
+        585.3763899200719,
+        792.1681663236872
+      ],
+      "score": 0.7611111111111111,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_t3_k12",
+      "elo": 731.5111452089147,
+      "ci95": [
+        610.059548127201,
+        827.5593391740397
+      ],
+      "score": 0.7694444444444445,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_t3_k12",
+      "elo": 738.8418624912492,
+      "ci95": [
+        614.4130761908623,
+        829.2729478695047
+      ],
+      "score": 0.7722222222222223,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_t3_k12",
+      "elo": 889.5414737215433,
+      "ci95": [
+        775.1344856022478,
+        991.9487783937566
+      ],
+      "score": 0.825,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_t3_k12",
+      "elo": 855.6484434145113,
+      "ci95": [
+        759.522132975093,
+        944.9336813976715
+      ],
+      "score": 0.8138888888888889,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_inh",
+      "elo": 1000.9557512634659,
+      "ci95": [
+        863.0219913481518,
+        1112.98110611858
+      ],
+      "score": 0.8583333333333333,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_inh",
+      "elo": 1041.838984820983,
+      "ci95": [
+        926.1767306500359,
+        1161.8254824964588
+      ],
+      "score": 0.8694444444444445,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_inh",
+      "elo": 971.5726330615101,
+      "ci95": [
+        850.338214499363,
+        1098.3495806464716
+      ],
+      "score": 0.85,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_inh",
+      "elo": 952.5775966297617,
+      "ci95": [
+        816.9894028948245,
+        1067.1701626037936
+      ],
+      "score": 0.8444444444444444,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_sinh",
+      "elo": 1247.3880891540396,
+      "ci95": [
+        1120.9448293737642,
+        1367.5292367960994
+      ],
+      "score": 0.9194444444444444,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_sinh",
+      "elo": 1247.3880891540396,
+      "ci95": [
+        1107.7512348181272,
+        1394.671265094489
+      ],
+      "score": 0.9194444444444444,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_sinh",
+      "elo": 1187.1315351374476,
+      "ci95": [
+        1074.0020154434544,
+        1303.1778437014896
+      ],
+      "score": 0.9055555555555556,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_sinh",
+      "elo": 1152.1043946596155,
+      "ci95": [
+        1014.5705352937929,
+        1271.9280802177614
+      ],
+      "score": 0.8972222222222223,
+      "games": 180,
+      "identified": true
+    }
+  ],
+  "games": [
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 57,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 69,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 77,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 99,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 61,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 31,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 93,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 25,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 35,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 29,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 83,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 75,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 103,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 33,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 75,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 109,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 27,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 59,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 55,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 97,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 25,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 77,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 85,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 91,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 61,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 89,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 115,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 61,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 75,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 57,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 131,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 47,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 145,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 99,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 75,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 43,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 35,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 45,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 47,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 51,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 125,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 57,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 115,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 69,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 39,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 41,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 39,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 47,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 69,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 83,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 79,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 91,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 107,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 127,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 89,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 133,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 63,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 97,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 123,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 103,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 0.0,
+      "plies": 126,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 141,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 47,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 57,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 91,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 115,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 83,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 101,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 37,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 109,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 115,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 85,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 57,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 141,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 111,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 101,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 51,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 87,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 113,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 0.0,
+      "plies": 104,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 0.5,
+      "plies": 97,
+      "reason": "draw"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 125,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 17,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 105,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 35,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 121,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 123,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 46,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 137,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 105,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 147,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 105,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 86,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 149,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 89,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 142,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 126,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 128,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 92,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.5,
+      "plies": 139,
+      "reason": "draw"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 142,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 52,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 1.0,
+      "plies": 101,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 76,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 1.0,
+      "plies": 101,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 94,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.15",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 48,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 78,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 32,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 40,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 116,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 128,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 88,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 96,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 126,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 92,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 84,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 86,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "draw"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 78,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 146,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_birth_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 59,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 41,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 75,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 77,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 35,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 61,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 61,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 45,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 109,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 41,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 37,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 45,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 111,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 49,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 89,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 27,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix1.00",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 113,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 69,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 27,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 93,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 61,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 101,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 41,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 47,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 35,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 95,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 45,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 19,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.95",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 115,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 69,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 115,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 19,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 59,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 19,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 95,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 133,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 89,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 101,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 49,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 97,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 57,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 41,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.90",
+      "result": 1.0,
+      "plies": 107,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 101,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 31,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 95,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 19,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 75,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 41,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 37,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 111,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 101,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 115,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 115,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.80",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 135,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 91,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 0.0,
+      "plies": 48,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 15,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 35,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 79,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 45,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 55,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 39,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 61,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 45,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 49,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 57,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 23,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 47,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.65",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 95,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 135,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 51,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 0.0,
+      "plies": 122,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 0.0,
+      "plies": 68,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 33,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 119,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 131,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 135,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 1.0,
+      "plies": 149,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.50",
+      "result": 0.0,
+      "plies": 66,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 99,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 45,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 89,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 78,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 77,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 49,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 92,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 61,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 146,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 147,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 1.0,
+      "plies": 45,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.30",
+      "result": 0.0,
+      "plies": 28,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 112,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.5,
+      "plies": 118,
+      "reason": "draw"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 114,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 34,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 86,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 1.0,
+      "plies": 131,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 112,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.5,
+      "plies": 84,
+      "reason": "draw"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 60,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 138,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 50,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.15",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 118,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 140,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 66,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 68,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 80,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 36,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 100,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 100,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 126,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 128,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 138,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 138,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 140,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_s300t3",
+      "black": "mix0.00",
+      "result": 0.0,
+      "plies": 106,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 20,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 70,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 92,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 88,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 44,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 44,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 92,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 32,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 120,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 110,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 98,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 44,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 60,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 138,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 78,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 46,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 60,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.5,
+      "plies": 57,
+      "reason": "draw"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 88,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 106,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 18,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 110,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 86,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 80,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 54,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 30,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 50,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 76,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 58,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 30,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 120,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 124,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 116,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 36,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 122,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 28,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 26,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 92,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 40,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 68,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 22,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 26,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 78,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 108,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 32,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 48,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 24,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 30,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 32,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 50,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 30,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 58,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 38,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 44,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 46,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 92,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 48,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 142,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 58,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 34,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 142,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 94,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 30,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 84,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 38,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 84,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 70,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 38,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 106,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 142,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 110,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 52,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 32,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 92,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 78,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 80,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 122,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 109,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 90,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 110,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 118,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 86,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.5,
+      "plies": 63,
+      "reason": "draw"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 48,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 102,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 76,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 37,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 66,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 61,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 99,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 75,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 96,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 86,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 17,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 133,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 108,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 115,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 103,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 95,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 109,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 109,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 87,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 95,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 83,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 57,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 135,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 90,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 43,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 27,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 125,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 91,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 21,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_birth_s300t3",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 94,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 94,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 40,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 36,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 66,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 84,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 52,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 58,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 90,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 48,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 66,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 58,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 60,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 24,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix1.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 30,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 110,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 20,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 76,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 70,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 70,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 94,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 70,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 90,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 116,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 116,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 36,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 52,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 34,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 52,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.95",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 94,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 34,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 98,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 30,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 38,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 70,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 40,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 15,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 120,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 134,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 84,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 90,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 38,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 86,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 130,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.90",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 48,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 130,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 28,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 148,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 36,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 46,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 94,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 76,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 48,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 112,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 88,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 32,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 32,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.80",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 40,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 124,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 68,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 94,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 112,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 70,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 54,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 149,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 68,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 98,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 34,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 34,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 108,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 128,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 86,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.65",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 83,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 20,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 24,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 118,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 20,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 136,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 102,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.50",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 84,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 90,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 145,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 78,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 35,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 60,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 60,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 50,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 111,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 142,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 115,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.30",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 129,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 123,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 115,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 21,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 127,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 20,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 61,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 0.0,
+      "plies": 116,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 101,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 63,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 37,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 87,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.15",
+      "black": "black_best_learned_s300t3",
+      "result": 0.5,
+      "plies": 111,
+      "reason": "draw"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 35,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 45,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 103,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 133,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 69,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 135,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 45,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 135,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 101,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 0.5,
+      "plies": 29,
+      "reason": "draw"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 23,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 69,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_s300t3",
+      "result": 1.0,
+      "plies": 55,
+      "reason": "checkmate"
+    }
+  ],
+  "pooled_from": [
+    "runs/lamarckian_500_mut02/best/elo_estimate.json",
+    "runs/lamarckian_500_mut02/best/elo_estimate_3ply.json",
+    "runs/lamarckian_3ply_600/best/elo_estimate_t3.json",
+    "runs/lamarckian_500_mut02/best/elo_estimate_4ply.json",
+    "runs/lamarckian_3ply_600/best/elo_estimate_t3_4ply.json",
+    "runs/lamarckian_3ply_600/best/elo_estimate_t3_k8.json",
+    "runs/lamarckian_3ply_600/best/elo_estimate_t3_k12.json",
+    "runs/lamarckian_3ply_inherit_700/best/elo_estimate_inh.json",
+    "runs/scaled_inherit_400/best/elo_estimate_sinh.json"
+  ],
+  "fit": {
+    "converged": true,
+    "iterations": 380,
+    "unidentified": []
+  }
+}

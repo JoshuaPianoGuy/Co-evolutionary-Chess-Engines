@@ -1,0 +1,48 @@
+# ---- Environment and caches -------------------------------------------------
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# ---- Large or regenerable data (see README "What is and isn't in the repo") --
+# Stockfish: rebuild from source (README "Setup").
+stockfish/
+# Seed positions (~760 MB): regenerate with seed_gen.py.
+seeds/
+# Games saved by the GUI and the blunder diagnosis.
+games/
+
+# ---- Runs -----------------------------------------------------------------------
+# Ignore everything under runs/ except: the run log, the queue scripts, each run's
+# config.json, the held-out set used by the offline commands, every Elo result
+# (needed to pool new ladders with old ones) and the best/ folders of the
+# engines the GUI plays.
+runs/*
+!runs/RUNS.md
+!runs/*.sh
+!runs/*/
+runs/*/*
+!runs/*/config.json
+!runs/scaled_eqc_ctrl/heldout.npy
+!runs/*/best/
+!runs/retrained_isl400/*/
+runs/retrained_isl400/*/*
+!runs/retrained_isl400/*/best/
+!runs/prio_test/*/
+runs/prio_test/*/*
+!runs/prio_test/*/best/
+runs/**/best/*
+!runs/**/best/elo_estimate*.json
+!runs/**/best/meta.json
+!runs/**/best/config.json
+# The GUI's engines keep their weights too.
+!runs/offline_a512/best/*
+!runs/islands_400_retrain/best/*
+!runs/retrained_isl400/g300/best/*
+!runs/retrained_isl400/g350/best/*
+# Elo results for champion snapshots (e.g. islands gen 150).
+!runs/*/champions/
+runs/*/champions/*
+!runs/*/champions/*/
+runs/*/champions/*/*
+!runs/*/champions/*/elo_estimate*.json

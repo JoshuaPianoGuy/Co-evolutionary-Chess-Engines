@@ -1,0 +1,5 @@
+# Apple Silicon only (MLX). Python 3.15.
+bulletchess==0.4.0
+matplotlib==3.11.2
+mlx==0.32.4
+numpy==2.5.5

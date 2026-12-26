@@ -1,0 +1,4575 @@
+{
+  "anchor": {
+    "mix0.00": 1320.0
+  },
+  "ratings": [
+    {
+      "player": "mix1.00",
+      "elo": -298.3584639443516,
+      "ci95": [
+        -566.4578874853942,
+        -128.303237432561
+      ],
+      "score": 0.31666666666666665,
+      "games": 90,
+      "identified": true
+    },
+    {
+      "player": "mix0.95",
+      "elo": -188.55341706451034,
+      "ci95": [
+        -422.93099300732894,
+        -23.989114190086564
+      ],
+      "score": 0.46,
+      "games": 150,
+      "identified": true
+    },
+    {
+      "player": "mix0.90",
+      "elo": -116.73743356129877,
+      "ci95": [
+        -328.9067923650628,
+        34.719393841995675
+      ],
+      "score": 0.4361111111111111,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "mix0.80",
+      "elo": 50.3596988315664,
+      "ci95": [
+        -158.10405882608072,
+        188.66761027048744
+      ],
+      "score": 0.48055555555555557,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "mix0.65",
+      "elo": 223.46085820272594,
+      "ci95": [
+        41.02299428084011,
+        354.4688715790426
+      ],
+      "score": 0.48055555555555557,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "mix0.50",
+      "elo": 428.0634618067554,
+      "ci95": [
+        258.0639955882975,
+        560.2168921315075
+      ],
+      "score": 0.48333333333333334,
+      "games": 180,
+      "identified": true
+    },
+    {
+      "player": "mix0.30",
+      "elo": 652.0763462494679,
+      "ci95": [
+        503.27714026701534,
+        751.9717915195091
+      ],
+      "score": 0.14741379310344827,
+      "games": 580,
+      "identified": true
+    },
+    {
+      "player": "mix0.15",
+      "elo": 965.2895735731317,
+      "ci95": [
+        879.384659953659,
+        1027.6112341436324
+      ],
+      "score": 0.14577464788732394,
+      "games": 710,
+      "identified": true
+    },
+    {
+      "player": "mix0.00",
+      "elo": 1320.0,
+      "ci95": [
+        1320.0,
+        1320.0
+      ],
+      "score": 0.1588709677419355,
+      "games": 1860,
+      "identified": true
+    },
+    {
+      "player": "skill1",
+      "elo": 1529.2274221738649,
+      "ci95": [
+        1501.0360276365057,
+        1561.8007285286394
+      ],
+      "score": 0.30273224043715846,
+      "games": 1830,
+      "identified": true
+    },
+    {
+      "player": "skill2",
+      "elo": 1655.0770268730596,
+      "ci95": [
+        1627.519363749996,
+        1686.5071541524046
+      ],
+      "score": 0.4443548387096774,
+      "games": 1860,
+      "identified": true
+    },
+    {
+      "player": "skill3",
+      "elo": 1767.6029805953967,
+      "ci95": [
+        1736.931684867367,
+        1797.2829878569758
+      ],
+      "score": 0.571505376344086,
+      "games": 1860,
+      "identified": true
+    },
+    {
+      "player": "elo1600",
+      "elo": 1715.1408143811045,
+      "ci95": [
+        1689.1644359291727,
+        1745.916200233147
+      ],
+      "score": 0.4889784946236559,
+      "games": 1860,
+      "identified": true
+    },
+    {
+      "player": "skill6",
+      "elo": 2051.9800942566917,
+      "ci95": [
+        2022.8731971136256,
+        2084.1587279299347
+      ],
+      "score": 0.8450819672131148,
+      "games": 1830,
+      "identified": true
+    },
+    {
+      "player": "elo2000",
+      "elo": 1920.3330067969289,
+      "ci95": [
+        1892.2239806830921,
+        1952.1196745171342
+      ],
+      "score": 0.7274011299435028,
+      "games": 1770,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_prio_s0_6ply",
+      "elo": 1924.182089917442,
+      "ci95": [
+        1876.3166267847685,
+        1977.4438233276205
+      ],
+      "score": 0.7160714285714286,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_prio_s0_6ply",
+      "elo": 1908.7198732144864,
+      "ci95": [
+        1855.556456875451,
+        1972.230717973793
+      ],
+      "score": 0.7017857142857142,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth",
+      "elo": 1551.8571551341795,
+      "ci95": [
+        1500.5306410323533,
+        1601.947746035299
+      ],
+      "score": 0.4140625,
+      "games": 320,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned",
+      "elo": 1520.4605929984918,
+      "ci95": [
+        1470.4982208095237,
+        1571.1906372516128
+      ],
+      "score": 0.3875,
+      "games": 320,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth",
+      "elo": 1503.3316150021215,
+      "ci95": [
+        1459.3368148385293,
+        1556.9986928618066
+      ],
+      "score": 0.3734375,
+      "games": 320,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned",
+      "elo": 1526.0877883477795,
+      "ci95": [
+        1464.7677771320407,
+        1578.7820145621545
+      ],
+      "score": 0.3921875,
+      "games": 320,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_4ply",
+      "elo": 1651.5304511938623,
+      "ci95": [
+        1600.9734649487993,
+        1706.1103009330373
+      ],
+      "score": 0.4357142857142857,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_4ply",
+      "elo": 1625.825876178524,
+      "ci95": [
+        1581.1530527692448,
+        1673.530225172534
+      ],
+      "score": 0.4089285714285714,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_4ply",
+      "elo": 1604.9081670341393,
+      "ci95": [
+        1552.5085850431603,
+        1662.539277731562
+      ],
+      "score": 0.3875,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_4ply",
+      "elo": 1563.616812587201,
+      "ci95": [
+        1511.8525389518604,
+        1611.8342050893496
+      ],
+      "score": 0.3464285714285714,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_islands300",
+      "elo": 1547.2382148165452,
+      "ci95": [
+        1494.1844747190612,
+        1606.3055745080528
+      ],
+      "score": 0.475,
+      "games": 360,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_islands300",
+      "elo": 1554.467581960857,
+      "ci95": [
+        1510.9921946910702,
+        1605.6600300668226
+      ],
+      "score": 0.48055555555555557,
+      "games": 360,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_islands300",
+      "elo": 1504.4613880182885,
+      "ci95": [
+        1448.955956544271,
+        1561.5069446280443
+      ],
+      "score": 0.44305555555555554,
+      "games": 360,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_islands300",
+      "elo": 1549.0508342415462,
+      "ci95": [
+        1500.204263537581,
+        1599.0875593820247
+      ],
+      "score": 0.47638888888888886,
+      "games": 360,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_islands300_4ply",
+      "elo": 1624.0960630663287,
+      "ci95": [
+        1574.5489106940508,
+        1673.5017367487874
+      ],
+      "score": 0.40714285714285714,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_islands300_4ply",
+      "elo": 1681.9160519508382,
+      "ci95": [
+        1633.718334152686,
+        1738.2242418365747
+      ],
+      "score": 0.46785714285714286,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_islands300_4ply",
+      "elo": 1596.0787562364671,
+      "ci95": [
+        1547.0260279263791,
+        1647.5982965836097
+      ],
+      "score": 0.37857142857142856,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_islands300_4ply",
+      "elo": 1592.5260976626107,
+      "ci95": [
+        1539.2408468818992,
+        1651.7994714637964
+      ],
+      "score": 0.375,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_islands300_5ply",
+      "elo": 1727.029402255727,
+      "ci95": [
+        1674.8727015693084,
+        1775.751079561309
+      ],
+      "score": 0.5160714285714286,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_islands300_5ply",
+      "elo": 1768.869070021588,
+      "ci95": [
+        1720.4056724717577,
+        1822.963328907405
+      ],
+      "score": 0.5607142857142857,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_islands300_5ply",
+      "elo": 1680.237488263693,
+      "ci95": [
+        1632.2075525181242,
+        1729.9205648718246
+      ],
+      "score": 0.4660714285714286,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_islands300_5ply",
+      "elo": 1732.0345128871627,
+      "ci95": [
+        1686.6284420996817,
+        1782.458142063471
+      ],
+      "score": 0.5214285714285715,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_islands300_6ply",
+      "elo": 1768.869070021588,
+      "ci95": [
+        1721.3977620864437,
+        1822.4598977974542
+      ],
+      "score": 0.5607142857142857,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_islands300_6ply",
+      "elo": 1797.6651184973596,
+      "ci95": [
+        1749.2346476126636,
+        1851.9597392150142
+      ],
+      "score": 0.5910714285714286,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_islands300_6ply",
+      "elo": 1713.6854083650057,
+      "ci95": [
+        1675.0708301564546,
+        1763.224566625491
+      ],
+      "score": 0.5017857142857143,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_islands300_6ply",
+      "elo": 1778.987301800377,
+      "ci95": [
+        1733.6192221139854,
+        1831.4338220840514
+      ],
+      "score": 0.5714285714285714,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_offline512",
+      "elo": 1662.8114271600566,
+      "ci95": [
+        1619.1564793438563,
+        1715.9844774619155
+      ],
+      "score": 0.5680555555555555,
+      "games": 360,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_offline512",
+      "elo": 1624.197299193733,
+      "ci95": [
+        1578.3007528834116,
+        1674.5290915101461
+      ],
+      "score": 0.5361111111111111,
+      "games": 360,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_offline512_6ply",
+      "elo": 1990.3591534100974,
+      "ci95": [
+        1941.700170427342,
+        2049.881880102305
+      ],
+      "score": 0.7732142857142857,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_offline512_6ply",
+      "elo": 1922.2295626624468,
+      "ci95": [
+        1865.5793772938694,
+        1982.7643693763557
+      ],
+      "score": 0.7142857142857143,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_isl400rt",
+      "elo": 1664.475083742513,
+      "ci95": [
+        1617.3410119607363,
+        1720.6788441911033
+      ],
+      "score": 0.5694444444444444,
+      "games": 360,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_isl400rt",
+      "elo": 1676.0951203296331,
+      "ci95": [
+        1623.2318205390343,
+        1728.689184893201
+      ],
+      "score": 0.5791666666666667,
+      "games": 360,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_isl400rt",
+      "elo": 1624.197299193733,
+      "ci95": [
+        1578.7668497691986,
+        1670.93199397887
+      ],
+      "score": 0.5361111111111111,
+      "games": 360,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_isl400rt",
+      "elo": 1657.8142320103934,
+      "ci95": [
+        1608.97000632827,
+        1710.868386615232
+      ],
+      "score": 0.5638888888888889,
+      "games": 360,
+      "identified": true
+    },
+    {
+      "player": "white_best_birth_isl400rt_6ply",
+      "elo": 1865.9990264864048,
+      "ci95": [
+        1806.277014768329,
+        1919.6000901607372
+      ],
+      "score": 0.6607142857142857,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_isl400rt_6ply",
+      "elo": 1884.2903635883656,
+      "ci95": [
+        1836.737281224148,
+        1939.8723200479644
+      ],
+      "score": 0.6785714285714286,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "black_best_birth_isl400rt_6ply",
+      "elo": 1862.3865140166604,
+      "ci95": [
+        1813.0347261592347,
+        1915.7096425258294
+      ],
+      "score": 0.6571428571428571,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_isl400rt_6ply",
+      "elo": 1910.6334975095624,
+      "ci95": [
+        1856.7920307061197,
+        1969.6727341716667
+      ],
+      "score": 0.7035714285714286,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_rt300_6ply",
+      "elo": 1918.341870440513,
+      "ci95": [
+        1868.3636012973768,
+        1966.3160994615591
+      ],
+      "score": 0.7107142857142857,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_rt300_6ply",
+      "elo": 1842.7585203616386,
+      "ci95": [
+        1794.227931095765,
+        1893.1194129065132
+      ],
+      "score": 0.6375,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "white_best_learned_rt350_6ply",
+      "elo": 1884.2903635883656,
+      "ci95": [
+        1836.231370193554,
+        1940.029482428289
+      ],
+      "score": 0.6785714285714286,
+      "games": 280,
+      "identified": true
+    },
+    {
+      "player": "black_best_learned_rt350_6ply",
+      "elo": 1895.4664112411192,
+      "ci95": [
+        1846.2120477883027,
+        1949.386271224539
+      ],
+      "score": 0.6892857142857143,
+      "games": 280,
+      "identified": true
+    }
+  ],
+  "games": [
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 83,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 63,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 49,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 79,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 87,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 29,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 85,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 59,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 59,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 51,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 35,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 91,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 83,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 63,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 49,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 95,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 125,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 45,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 63,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 75,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 69,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 37,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 55,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 41,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 63,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 37,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 59,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 59,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "mix0.00",
+      "result": 1.0,
+      "plies": 51,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 41,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 79,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 35,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 83,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 45,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 55,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 89,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 113,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 97,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 0.5,
+      "plies": 98,
+      "reason": "draw"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 55,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 51,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 47,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 55,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 0.0,
+      "plies": 130,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 59,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 47,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 85,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 57,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 99,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 55,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 47,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 79,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 51,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 51,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 57,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 87,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill1",
+      "result": 1.0,
+      "plies": 135,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 77,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 57,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 89,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 91,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 137,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 109,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 115,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 87,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 0.0,
+      "plies": 70,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 0.0,
+      "plies": 54,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 0.0,
+      "plies": 44,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 0.5,
+      "plies": 102,
+      "reason": "draw"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 85,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 75,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 59,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 87,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 0.0,
+      "plies": 100,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 105,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 59,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 89,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 77,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 113,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 89,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 83,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 0.0,
+      "plies": 54,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 117,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 85,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill2",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 63,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 91,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 49,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 63,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 111,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 0.0,
+      "plies": 136,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 123,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 79,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 123,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 0.0,
+      "plies": 20,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 0.0,
+      "plies": 68,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 63,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 117,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 0.0,
+      "plies": 100,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 0.0,
+      "plies": 78,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 127,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 0.0,
+      "plies": 98,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 69,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 127,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 63,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 103,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 75,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 33,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 95,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill3",
+      "result": 1.0,
+      "plies": 121,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 65,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 77,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 101,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 0.0,
+      "plies": 98,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 83,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 123,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 147,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 0.5,
+      "plies": 143,
+      "reason": "draw"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 91,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 69,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 135,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 101,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 107,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 0.0,
+      "plies": 46,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 61,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 87,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 83,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 85,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 0.0,
+      "plies": 126,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 0.0,
+      "plies": 28,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 143,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 89,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 113,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 95,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 101,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 1.0,
+      "plies": 79,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 0.5,
+      "plies": 97,
+      "reason": "draw"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo1600",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 84,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.5,
+      "plies": 96,
+      "reason": "draw"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 44,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 66,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 86,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 110,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 76,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 146,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 1.0,
+      "plies": 91,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 1.0,
+      "plies": 69,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 110,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 46,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 1.0,
+      "plies": 77,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 92,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 68,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 1.0,
+      "plies": 117,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 1.0,
+      "plies": 39,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.5,
+      "plies": 146,
+      "reason": "draw"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.5,
+      "plies": 67,
+      "reason": "draw"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 44,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 38,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 118,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 94,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.5,
+      "plies": 110,
+      "reason": "draw"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 106,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 100,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "skill6",
+      "result": 1.0,
+      "plies": 87,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.5,
+      "plies": 104,
+      "reason": "draw"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 58,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 141,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 93,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 85,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 131,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 75,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 135,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 110,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 91,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 28,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 76,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 88,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 109,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 105,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 143,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 88,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 75,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 54,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 85,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 134,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 132,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 122,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 46,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 63,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 60,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 32,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 0.0,
+      "plies": 126,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 95,
+      "reason": "checkmate"
+    },
+    {
+      "white": "white_best_learned_prio_s0_6ply",
+      "black": "elo2000",
+      "result": 1.0,
+      "plies": 133,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 70,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 68,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 78,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 60,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 80,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 92,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 22,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 54,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 46,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 30,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 80,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 21,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 38,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 84,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 76,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 84,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 66,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 70,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 76,
+      "reason": "checkmate"
+    },
+    {
+      "white": "mix0.00",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 77,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 92,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 122,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 134,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 40,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 68,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 52,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 70,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 92,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 46,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 72,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 142,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 52,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 106,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 84,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 78,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 40,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 52,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 80,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 78,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 60,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 76,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 148,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 68,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 86,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 42,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill1",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 125,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 70,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 60,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 78,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 133,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 30,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 120,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 116,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 78,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 126,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 90,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 119,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 92,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 113,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 43,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 148,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 108,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 131,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 43,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 104,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 113,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 96,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 60,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 60,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 104,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 119,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 52,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 74,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 60,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 98,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill2",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 115,
+      "reason": "draw"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 95,
+      "reason": "draw"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 88,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 54,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 90,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 88,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 104,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 112,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 112,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 90,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 49,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 135,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 73,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 62,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 126,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 116,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 65,
+      "reason": "draw"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 82,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 144,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 76,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 126,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 146,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 92,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 98,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 128,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 126,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 102,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 100,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 98,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill3",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 110,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 104,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 112,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 50,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 76,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 94,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 38,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 64,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 88,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 123,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 95,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 88,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 100,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 120,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 111,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 89,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 102,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 96,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 45,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 98,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 50,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 70,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 96,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 90,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 84,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 56,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 114,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 134,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 143,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 49,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 123,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 67,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 80,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 71,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo1600",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 79,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 59,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 107,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 68,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 141,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 109,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 98,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 113,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 33,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 99,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 91,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 112,
+      "reason": "draw"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 94,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 89,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 136,
+      "reason": "draw"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 107,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 149,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 114,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 109,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 98,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 93,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 89,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 97,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 103,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 94,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 121,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 84,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 120,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 93,
+      "reason": "checkmate"
+    },
+    {
+      "white": "skill6",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 106,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 98,
+      "reason": "draw"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 120,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 112,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 116,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 112,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 119,
+      "reason": "draw"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 118,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 63,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 123,
+      "reason": "draw"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 142,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 86,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 140,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 109,
+      "reason": "draw"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 134,
+      "reason": "draw"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 98,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 127,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 80,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 86,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 91,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 86,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 114,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 81,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 147,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 86,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.5,
+      "plies": 150,
+      "reason": "adjudicated"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 53,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 112,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 88,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 99,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 88,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 1.0,
+      "plies": 91,
+      "reason": "checkmate"
+    },
+    {
+      "white": "elo2000",
+      "black": "black_best_learned_prio_s0_6ply",
+      "result": 0.0,
+      "plies": 66,
+      "reason": "checkmate"
+    }
+  ],
+  "pooled_from": [
+    "runs/scaled_eqc_ctrl/best/elo_estimate.json",
+    "runs/scaled_eqc_ctrl/best/elo_estimate_4ply.json",
+    "runs/islands_300/best/elo_estimate_islands300.json",
+    "runs/islands_300/best/elo_estimate_islands300_4ply.json",
+    "runs/islands_300/best/elo_estimate_islands300_5ply.json",
+    "runs/islands_300/best/elo_estimate_islands300_6ply.json",
+    "runs/offline_a512/best/elo_estimate_offline512.json",
+    "runs/offline_a512/best/elo_estimate_offline512_6ply.json",
+    "runs/islands_400_retrain/best/elo_estimate_isl400rt.json",
+    "runs/islands_400_retrain/best/elo_estimate_isl400rt_6ply.json",
+    "runs/retrained_isl400/g300/best/elo_estimate_rt300_6ply.json",
+    "runs/retrained_isl400/g350/best/elo_estimate_rt350_6ply.json"
+  ],
+  "fit": {
+    "converged": true,
+    "iterations": 525,
+    "unidentified": []
+  }
+}
